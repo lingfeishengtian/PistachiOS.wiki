@@ -6,7 +6,7 @@
 
 * Building
    - [On Mac](Building-on-Mac)
-   - [On Windows]()
+   - [On Windows](Building-on-Windows)
    - [WIP] On Linux
 * [Makefile](Makefile)
 
