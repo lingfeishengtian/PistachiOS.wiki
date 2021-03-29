@@ -9,5 +9,6 @@
    - [On Windows](Building-on-Windows)
    - [WIP] On Linux
 * [Makefile](Makefile)
+* [Configuring VSCode](Configuring-VSCode)
 
 ## Progress & TODO
