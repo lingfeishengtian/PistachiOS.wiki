@@ -1,6 +1,6 @@
 # Menu
 
-**[Home](home)**
+* **[Home](home)**
 
 ## Documentation
 
